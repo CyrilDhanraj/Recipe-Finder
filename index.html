@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlavourVerse | Discover Your Next Favourite Recipe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="#">FLAVOUR<span>VERSE.</span></a>
+    <button class="favourite-button" id="showFavourites">♥ My Favourites</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">A WORLD OF FLAVOUR AWAITS</p>
+      <h1>Discover. Cook.<br><span>Fall in Love.</span></h1>
+      <p class="hero-description">
+        Find easy recipes, explore new flavours, and bring something delicious to your table.
+      </p>
+      <div class="season-pill">🌿 Fresh ideas for every season</div>
+    </section>
+
+    <section class="search-section">
+      <p class="eyebrow">YOUR NEXT MEAL STARTS HERE</p>
+      <h2>What would you like to cook?</h2>
+      <p>Search by dish, ingredient, or food type.</p>
+
+      <form id="searchForm" class="search-bar">
+        <input id="searchInput" type="search"
+          placeholder="Try chicken noodles, samosa, pasta..."
+          aria-label="Search recipes">
+        <button type="submit">Search</button>
+      </form>
+
+      <div class="category-list" id="categoryList">
+        <button class="category active" data-category="All">All Recipes</button>
+        <button class="category" data-category="Snacks">🍟 Snacks</button>
+        <button class="category" data-category="Breakfast">🍳 Breakfast</button>
+        <button class="category" data-category="Main Course">🍛 Main Course</button>
+        <button class="category" data-category="Desserts">🍰 Desserts</button>
+        <button class="category" data-category="Drinks">🥤 Drinks</button>
+      </div>
+    </section>
+
+    <section class="collection">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE COLLECTION</p>
+          <h2 id="collectionTitle">Explore the Kitchen</h2>
+          <p id="resultMessage">Simple recipes for everyone.</p>
+        </div>
+        <span class="recipe-count" id="recipeCount"></span>
+      </div>
+
+      <div class="recipe-grid" id="recipeGrid"></div>
+    </section>
+
+    <section class="closing-note">
+      <p class="eyebrow">COOK WITH CURIOSITY</p>
+      <h2>Every dish tells a story.</h2>
+      <p>Start with simple ingredients. Create something wonderful.</p>
+    </section>
+  </main>
+
+  <div class="modal" id="recipeModal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="close-modal" id="closeModal" aria-label="Close">×</button>
+      <div id="recipeDetails"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Made with ♥ at FlavourVerse. Happy cooking!</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
